@@ -13,4 +13,4 @@ de la ventana
 
 ---------------------------------------
 
-                      ![](https://github.com/lgomezb/ITT-Public/blob/main/Desarrollo%20de%20interfaces/wiki_photos/subtraction.JPG)
+ ![](https://github.com/lgomezb/ITT-Public/blob/main/Desarrollo%20de%20interfaces/wiki_photos/subtraction.JPG)
